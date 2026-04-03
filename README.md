@@ -1,16 +1,25 @@
-# React + Vite
+# 🤖 AI Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Description
+AI Hub is a modern web application where users can explore and purchase subscriptions to a variety of powerful AI tools in one place.  
+It provides a smooth and user-friendly platform to discover, compare, and access premium AI products for productivity, design, coding, and more.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technologies Used
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- Tailwind CSS
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
+- 🔹 Browse and explore a wide range of AI tools with detailed information  
+- 🔹 Purchase and manage subscriptions 
+- 🔹 Clean and responsive user interface for a seamless experience  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🙌 Author
+- Jumana
